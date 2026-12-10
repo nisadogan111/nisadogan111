@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi there! 👋 I'm Nisa
 
-<!--
-**nisadogan111/nisadogan111** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Artificial Intelligence Operator Student
 
-Here are some ideas to get you started:
+💻 I'm interested in Artificial Intelligence, Software Development, and Programming.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently learning:
+- Python
+- Artificial Intelligence
+- Web Development
+- Programming Fundamentals
+
+🚀 Projects:
+- **SkillSwap** – A platform where people exchange skills and teach each other without money.
+
+🎯 My Goals:
+- Improve my programming skills.
+- Build creative projects.
+- Explore Artificial Intelligence technologies.
+- Keep learning and developing myself.
+
+📫 Welcome to my GitHub profile!
+
+---
+
+*"Learning, building, and improving every day."* ✨
